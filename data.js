@@ -337,7 +337,7 @@ const quizData = [
   "image": "images/TF37.jpg",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第37題"
 },
 {

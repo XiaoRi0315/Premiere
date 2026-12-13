@@ -253,10 +253,10 @@ const quizData = [
 {
   "type": "是非題",
   "question": "調整音量時，如果是在檢視訊軌關鍵影格(Track Keyframes)時，將無法選取聲音切段。",
-  "image": "images/T28.jpg",
+  "image": "images/TF28.jpg",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第28題"
 },
 {
@@ -364,7 +364,7 @@ const quizData = [
   "image": "",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第40題"
 },
 {
@@ -373,7 +373,7 @@ const quizData = [
   "image": "images/TF41.jpg",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第41題"
 },
 {
@@ -382,7 +382,7 @@ const quizData = [
   "image": "",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第42題"
 },
 {
@@ -391,7 +391,7 @@ const quizData = [
   "image": "",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第43題"
 },
 {
@@ -634,7 +634,7 @@ const quizData = [
   "image": "",
   "A": "是",
   "B": "否",
-  "answer": "B",
+  "answer": "A",
   "explanation": "可查看第70題"
 },
 {
@@ -675,8 +675,8 @@ const quizData = [
 },
 {
   "type": "是非題",
-  "question": "使用 Remix Tool 重新混音工具 調整音樂長度時，是透過改變音訊的播放速度以改變音樂長度。",
-  "image": "images/TF75.jpg",
+  "question": "使用 Remix Tool 重新混音工具 [img:images/TF75-T.jpg] 調整音樂長度時，是透過改變音訊的播放速度以改變音樂長度。",
+  "image": "",
   "A": "是",
   "B": "否",
   "answer": "B",
